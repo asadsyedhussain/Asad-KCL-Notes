@@ -32,7 +32,7 @@ jobs:
           npx quartz plugin add @quartz-community/obsidian-plugin-excalidraw
       - name: Build Quartz
         working-directory: ./quartz
-        run: npx quartz build --directory=../notes --output=../public
+        run: npx quartz build --directory=../notes --output=../public --concurrency=1
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
