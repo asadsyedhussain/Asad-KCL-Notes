@@ -1,0 +1,237 @@
+{
+  "main": {
+    "id": "345d94999296b77a",
+    "type": "split",
+    "children": [
+      {
+        "id": "cdf6d5809d279933",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "297b9f9a662d55f1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Elementary Logic/Week 9 - Propositional Logic Programming.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Week 9 - Propositional Logic Programming"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "69c7bb9c1f2cb16d",
+    "type": "split",
+    "children": [
+      {
+        "id": "0137530daffdd949",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9f2afadee952b682",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "aa2d373bd70a4b1d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "01860fbfc62a9fa6",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "eb338e3bdfeb4533",
+    "type": "split",
+    "children": [
+      {
+        "id": "cb3eb5158a0a6646",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1c6379c92fae820e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Foundations of Computing/Week 4 - Counting Finite Sets.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "5d20388a937b50db",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "6c0b591aaed48bc5",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "3923cc41311a61eb",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "0ddbc57be376daa9",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false
+    }
+  },
+  "active": "297b9f9a662d55f1",
+  "lastOpenFiles": [
+    "Elementary Logic/Week 8 - Semantics of predicate logic.md",
+    "Elementary Logic/Week 9 - Propositional Logic Programming.md",
+    "Elementary Logic/Week 5 - Proving with Natural Deduction.md",
+    "Excalidraw/Drawing 2026-10-14 12.15.12.excalidraw.md",
+    "Excalidraw/Drawing 2026-10-06 15.27.30.excalidraw.md",
+    "Excalidraw/Drawing 2026-09-29 17.21.00.excalidraw.md",
+    "Programming Practice and Applications/Week 5 - Iterating Over Collections.md",
+    "Programming Practice and Applications/Week 4 - Grouping Objects.md",
+    "Untitled.md",
+    "README.md",
+    "uni-notes/README.md",
+    "uni-notes",
+    "Pasted image 20261207180327.png",
+    "Pasted image 20261207145329.png",
+    "ELA W8 - Human written SV notes.txt",
+    "Elementary Logic/Week 7 - Predicate Logic.md",
+    "Elementary Logic/Week 1 - Introduction to Propositional Logic.md",
+    "Programming Practice and Applications/Week 7 - More sophisticated behaviour.md",
+    "Foundations of Computing/Week 7 - Graphs.md",
+    "Excalidraw/Drawing 2026-11-17 15.48.24.excalidraw.md",
+    "Computer Systems/Week 5 - Assembly 1.md",
+    "Computer Systems/Week 4 - Floating-Point Binary.md",
+    "Computer Systems/Week 3 - Binary Arithmetic.md",
+    "Computer Systems/Week 2 - An Introduction to Binary.md",
+    "Computer Systems/Week 1 - Intro.md",
+    "Foundations of Computing/Week 4 - Counting Finite Sets.md",
+    "Foundations of Computing/Week 5 - Discrete Probability.md",
+    "Elementary Logic/Week 4 - Checking the Validity of Arguments.md",
+    "Foundations of Computing/Week 1 - Set Notation.md",
+    "Pasted image 20261109002039.png",
+    "Elementary Logic/Untitled.canvas",
+    "Elementary Logic/Untitled.base",
+    "Excalidraw/Drawing 2026-09-29 17.18.58.excalidraw.md",
+    "Pasted image 20261023002407.png",
+    "Pasted image 20261022234741.png",
+    "Pasted image 20261020135850.png",
+    "Computer Systems",
+    "Programming Practice and Applications",
+    "Elementary Logic",
+    "Tutorials",
+    "Excalidraw",
+    "Foundations of Computing"
+  ]
+}
