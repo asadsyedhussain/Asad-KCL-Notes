@@ -4,6 +4,6 @@ The best way to view the notes is via the [Quartz instance](https://asadsyedhuss
 
 Do note that the view of some diagrams can be cooked in the preview in Quartz - one because dark mode doesn't make the strokes light; two because filled bits aren't showing for some reason. An example is [week 1 of FC1](https://asadsyedhussain.github.io/Asad-KCL-Notes/foundations-of-computing/week-1---set-notation), where diagrams *should* look like this:
 
-![Screenshot of Asad's screen where sections of venn diagrams are filled.](https://github.com/asadsyedhussain/Asad-KCL-Notes/tree/master/images/readme1.png)
+![Screenshot of Asad's screen where sections of venn diagrams are filled.](https://github.com/asadsyedhussain/Asad-KCL-Notes/blob/master/images/readme1.png)
 
 ... but don't.
