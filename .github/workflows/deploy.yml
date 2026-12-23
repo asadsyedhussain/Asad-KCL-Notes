@@ -27,7 +27,9 @@ jobs:
           node-version: 22
       - name: Install Dependencies
         working-directory: ./quartz
-        run: npm ci
+        run: |
+          npm ci
+          npx quartz plugin add @quartz-community/obsidian-plugin-excalidraw
       - name: Build Quartz
         working-directory: ./quartz
         run: npx quartz build --directory=../notes --output=../public
