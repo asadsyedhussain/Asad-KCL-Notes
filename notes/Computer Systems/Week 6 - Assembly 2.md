@@ -104,5 +104,25 @@ Returning to the original code is done by running `JumpI X`, where "X" is the ad
 As such, the first line of a subroutine should be an empty data instruction, like `DEC 0`, and not the starting instruction of the subroutine.
 
 We say that `JnS` has limited functionality for calling subroutines as the first line is reserved for the return address, so it can't be used to safely implement recursion.
+## Conditional statements
 
-With []()
+With [[Week 5 - Assembly 1#Instruction set architecture|the ISA of MARIE]], you can implement conditional statements and loops by using `Skipcond` to skip a `Jump` statement that would otherwise jump to an alternative block of code or back to the top of a loop until the condition is met. E.g.:
+
+```MARIE
+If,     Load X
+        Subt Y
+        Skipcond 400
+        Jump Else
+        
+Then,   Load X
+        Add Y
+        Jump EndIf
+
+Else,   Load X
+        Add X
+        
+EndIf,  Halt
+
+X,      DEC 4
+Y,      DEC 5
+```
