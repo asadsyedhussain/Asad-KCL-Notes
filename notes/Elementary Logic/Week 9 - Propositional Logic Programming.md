@@ -65,4 +65,4 @@ Resolution procedures generate **derivation trees**, which are constructed upsid
 
 Since the list of rules is ordered, if multiple rules appear with the same head, the first one should be used and mark a branching point. E.g. if there's $A \to B$ and $C \to B$ then you use the first one first.
 - If taking this path leads to a failure, you **backtrack** to the branching point and go for the next rule with the same head.
-- If the path leads to a success, you don't need to backtrack, as the procedure has already succeeded.
+- If the path leads to a success, you don't need to backtrack, as the procedure has already succeeded due to the fact that the applied rules were already **sufficient** to answer the query.
