@@ -1,0 +1,89 @@
+## Satisfiability and validity
+
+A model helps us make sense of the **fixed** components of our language as specified by the signature.
+
+However, to make sense of **variable** components, we need another function called **variable assignment**. Given a model $\mathcal{M}$, we define a variable assignment over the model $\mathcal{M}$ to be a function:
+$$V: \text{Var} \to D$$
+... which maps each variable to an object from the domain $D$.
+
+This variable assignment doesn't need to be injective or surjective - it will often assign multiple variables onto a single object. In fact, such mapping may be necessary to evaluate the truth or falsity of formulae.
+
+Given a model $\mathcal{M} = (D,\ \mathcal{I_P},\ \mathcal{I_F},\ \mathcal{I_C})$, a variable assignment $v : \text{Vars} \to D$ and a term $t \in \text{Tm}_{\mathcal{L}}$, we write $t^{M,V}$ to denote the object from $D$ that is labelled by the term $t$. It basically means **"The single object in the domain $D$ that the term $t$ evaluates to, given the model $\mathcal{M}$ and variable assignment $V$"**.
+- If $t=x \in \text{Vars}$ is a variable, then $$t^{M,V} = V(x)$$
+- If $t=a \in \mathcal{C}$ is a constant symbol then $$t^{M,V} = a^{\mathcal{I}}$$
+- If $t=f(t_1 , \ldots , t_n)$ for some $n$-ary function symbol $f \in \mathcal{F}$ and terms $t_1 , \ldots , t_n \in \text{Tm}_{\mathcal{L}}$ then $$t^{M,V} = f^{\mathcal{I}}(t_1^{M,V} , \ldots , t_n^{M,V})$$
+With a quick example, let's derive the following term with some rules:
+
+**Rules:** Let $M$ be a model such that $f^{\mathcal{I}}(x) = x^3$, $g^{\mathcal{I}}(x,y) = x+y$, $a^{\mathcal{I}} = 1$, $b^{\mathcal{I}} = 3$ and let $V$ be a variable assignment such that $V(x) = 7$. Evaluate:
+$$t=g(f(a),g(g(x,f(b)),x))$$
+(**Note:** We only have a superscript of $\mathcal{I}$ in the rules since $a$, $b$, $f$ and $g$ are fixed definitions inside the model $M$.)
+
+The rules state:
+- $f(x) = x^3$
+- $g(x,y) = x+y$
+- $a=1$
+- $b=3$
+- $x=7$
+Given this breakdown and barely GCSE-level maths, evaluating this is simple:
+$$
+\begin{aligned}
+t &= g(f(a),g(g(x,f(b)),x)) \\
+  &= f(a) + x + f(b) + x \\
+  &= f(a) + f(b) + 2x \\
+  &= f(1) + f(3) + 2 \cdot 7 \\
+  &= 1^3 + 3^3 + 14 \\
+  &= 1 + 27 + 14 \\
+  &= \mathbf{42}
+\end{aligned}
+$$
+### Ensuring satisfiability
+#### Atomic formulae
+
+Once we know how to interpret all the terms appearing in our formula, we can define whether or not a formula of predicate logic is satisfied in a given model under a given variable assignment inductively, starting first with the smallest wffs.
+
+Given a model $M = (D, \mathcal{I_C}, \mathcal{I_F}, \mathcal{I_P})$ and a variable assignment $V : \text{Vars} \to D$:
+- If $t_1, t_2 \in \text{Tm}_{\mathcal{L}}$ are terms then: $$M,V \vDash t_1 = t_2 \quad \iff \quad t_1^{M,V} = t_2^{M,V}$$
+- If $t_1 , \ldots , t_n \in \text{Tm}_{\mathcal{L}}$ are terms and $P \in \mathcal{P}$ is an $n$-ary predicate symbol then: $$M,V \vDash P(t_1 , \ldots , t_n) \quad \iff \quad (t_1^{M,V} , \ldots , t_n^{M,V}) \in P^{\mathcal{I}}$$
+In other words, to determine if an atomic formula is true in the model $M$, we:
+1. Evaluate each of the terms using our variable assignment $V$, constant interpretation $\mathcal{I_C}$ and function interpretation $\mathcal{I_F}$ to look up the objects from the domain $D$ that they refer to.
+2. We take one of two paths based on the form of the formula:
+	1. If our formula is in the form $t_1 = t_2$, we check whether or not the two objects $t_1^{M,V}$ and $t_2^{M,V}$ are the same object in the domain.
+	2. If our formula is in the form $P(t_1, \ldots, t_n)$:
+		1. We apply the **predicate interpretation** $\mathcal{I_P}$ to the predicate symbol $P$ to determine what subset of $n$-tuples from $D$ describe the relation $P$.
+		2. We then check if the $n$-tuple of objects $(t_1^{M,V}, \ldots, t_n^{M,V})$ belongs to the set of $n$-tuples returned by $\mathcal{I_P}(P)$.
+#### Boolean combinations
+
+Once we can check that an atomic formula is satisfiable, we can apply the usual truth-table rules to work out whether any Boolean combination of atomic formulae is satisfiable.
+
+Given a model $M = (D,\ \mathcal{I_P},\ \mathcal{I_F},\ \mathcal{I_C})$ and a variable assignment $V : \text{Vars} \to D$:
+$$
+\begin{aligned}
+
+M,V \vDash \neg F \quad &\iff \quad M,V \not\vDash F \\
+M,V \vDash (F \land G) \quad &\iff \quad M,V \vDash F \text{ and } M,V \vDash G \\
+M,V \vDash (F \lor G) \quad &\iff \quad M,V \vDash F \text{ or } M,V \vDash G \\
+M,V \vDash (F \to G) \quad &\iff \quad M,V \not\vDash F \text{ or } M,V \vDash G
+
+\end{aligned}
+$$
+These are the same as our rules for calculating satisfiability of a propositional formula from truth tables - just in a slightly more formal and compact form.
+#### Quantifiers
+
+Lastly, we still need to know how to work out if formulae involving quantifiers are satisfiable.
+
+Given a model $M = (D,\ \mathcal{I_P},\ \mathcal{I_F},\ \mathcal{I_C})$ and a variable assignment $V : \text{Vars} \to D$:
+$$
+\begin{aligned}
+
+\mathcal{M}, V \vDash \forall x\ F \quad &\iff \quad \mathcal{M}, V_{[x \mapsto a]} \vDash F \quad &\text{for every } a \in \mathcal{D} \\
+\mathcal{M}, V \vDash \exists x\ F \quad &\iff \quad \mathcal{M}, V_{[x \mapsto a]} \vDash F \quad &\text{for at least one } a \in \mathcal{D}
+
+\end{aligned}
+$$... where $V_{[x \mapsto a]}$ is a new variable assignment that behaves like $V$ on all variables except $x$, where it assigns the value $a \in D$.
+### Satisfiability and validity
+
+A formula of predicate logic is **satisfiable** if it can be made true under the right conditions. This eliminates the possibility that the formula is internally **inconsistent** or **contradictory**.
+
+One would be **valid**/a **tautology** if it is true in all possible models and variable assignments, meaning the formula is true based on its intrinsic structure rather than being contingent on any extrinsic facts about the external world.
+
+---
