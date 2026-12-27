@@ -25,10 +25,10 @@ Typically, memory is given in powers of 2 rather than 10 due to binary being exp
 
 | Prefix | Name | nth power of 2 |
 | ------ | ---- | -------------- |
-| Ki     | kebi | 3              |
-| Mi     | mibi | 6              |
-| Gi     | gibi | 9              |
-| Ti     | tebi | 12             |
+| Ki     | kebi | 10             |
+| Mi     | mibi | 20             |
+| Gi     | gibi | 30             |
+| Ti     | tebi | 40             |
 
 ## The computer level hierarchy
 
