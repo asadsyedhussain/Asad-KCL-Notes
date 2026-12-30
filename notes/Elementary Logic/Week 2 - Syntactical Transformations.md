@@ -117,19 +117,17 @@ A formula is in CNF if:
 - Negation is only applied to literals.
 - No conjunction appears in the scope of a disjunction. To put a formula into CNF, apply the following transformations until no further applications are possible:
   $$
-\begin{align}
-
-F \to G &\implies \neg F \lor G \\
-F \leftrightarrow G &\implies (F \to G) \land (G \to F) \\\\
-
-\neg(F \lor G) &\implies \neg F \land \neg G \\
-\neg(F \land G) &\implies \neg F \lor \neg G \\\\
-
-\neg\neg F &\implies F \\\\
-
-F \lor (G \land H) &\implies (F \lor G) \land (F \lor H) \\
-(F \land G) \lor H &\implies (F \lor H) \land (G \lor H)
-
-\end{align}
-$$
+  \begin{align}
+  F \to G &\implies \neg F \lor G \\
+  F \leftrightarrow G &\implies (F \to G) \land (G \to F) \\\\
+  
+  \neg(F \lor G) &\implies \neg F \land \neg G \\
+  \neg(F \land G) &\implies \neg F \lor \neg G \\\\
+  
+  \neg\neg F &\implies F \\\\
+  
+  F \lor (G \land H) &\implies (F \lor G) \land (F \lor H) \\
+  (F \land G) \lor H &\implies (F \lor H) \land (G \lor H)
+  \end{align}
+  $$
 To obtain a formula in CNF from a truth table, we have to consider the rows that output falsehood. For each row, use literals that make the proposition false in disjunction with others. Then you conjoin the resultant formulae.
