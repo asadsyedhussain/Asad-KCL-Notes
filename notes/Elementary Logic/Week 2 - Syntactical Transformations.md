@@ -34,7 +34,8 @@ P \to Q = \neg Q \to \neg P &\qquad \text{contraposition} \\
 \end{align}
 $$
 
-Any subformula can be replaced by an equivalent formula without changing the truth-value of its containing formula. E.g.: $$
+Any subformula can be replaced by an equivalent formula without changing the truth-value of its containing formula. E.g.:
+$$
 \begin{align}
 
 \text{From}            &\qquad \neg (Q \lor R) \equiv \neg Q \land \neg R \\
