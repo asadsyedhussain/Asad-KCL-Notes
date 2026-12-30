@@ -116,7 +116,7 @@ A formula is in CNF if:
 - It contains no connectives other than conjunction ($\land$), disjunction ($\lor$) and negation ($\neg$).
 - Negation is only applied to literals.
 - No conjunction appears in the scope of a disjunction. To put a formula into CNF, apply the following transformations until no further applications are possible:
-$$
+  $$
 \begin{align}
 
 F \to G &\implies \neg F \lor G \\
