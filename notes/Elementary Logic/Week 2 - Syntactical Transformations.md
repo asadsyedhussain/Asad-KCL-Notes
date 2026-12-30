@@ -34,7 +34,7 @@ P \to Q = \neg Q \to \neg P &\qquad \text{contraposition} \\
 \end{align}
 $$
 
-Any subformula can be replaced by an equivalent formula without changing the truth-value of its containing formula. E.g.:$$
+Any subformula can be replaced by an equivalent formula without changing the truth-value of its containing formula. E.g.: $$
 \begin{align}
 
 \text{From}            &\qquad \neg (Q \lor R) \equiv \neg Q \land \neg R \\
@@ -115,8 +115,7 @@ $$
 A formula is in CNF if:
 - It contains no connectives other than conjunction ($\land$), disjunction ($\lor$) and negation ($\neg$).
 - Negation is only applied to literals.
-- No conjunction appears in the scope of a disjunction. To put a formula into CNF, apply the following transformations until no further applications are possible:
-  $$
+- No conjunction appears in the scope of a disjunction. To put a formula into CNF, apply the following transformations until no further applications are possible: $$
   \begin{align}
   F \to G &\implies \neg F \lor G \\
   F \leftrightarrow G &\implies (F \to G) \land (G \to F) \\\\
